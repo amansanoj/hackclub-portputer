@@ -40,4 +40,4 @@ Put it in the main folder and voila
 
 ## Notes
 - I haven't tested this on real hardware yet so some of the M5.Display/M5.Keyboard calls might need tweaks once I actually flash it.
-- Made for [HackClub's Portputer YSWS](https://portputer.hackclub.com)
+- Made for [Hack Club's Portputer YSWS](https://portputer.hackclub.com)
